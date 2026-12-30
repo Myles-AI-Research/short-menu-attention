@@ -21,6 +21,6 @@ The 26-page PDF was checked for empty author metadata, embedded fonts, text boun
 
 ## Earlier edition and credit
 
-The [v1.0.0 paper](https://github.com/Myles-Li/short-menu-attention/blob/v1.0.0/paper.pdf) corresponds to the retained [Typst source](paper.typ). See the [original build instructions](https://github.com/Myles-Li/short-menu-attention/tree/v1.0.0#rebuild-the-paper) for that edition.
+The [v1.0.0 paper](https://github.com/Myles-AI-Research/short-menu-attention/blob/v1.0.0/paper.pdf) corresponds to the retained [Typst source](paper.typ). See the [original build instructions](https://github.com/Myles-AI-Research/short-menu-attention/tree/v1.0.0#rebuild-the-paper) for that edition.
 
 The AI4Math starter and the local build and PDF checking helpers use the MIT terms in [STYLE-LICENSE](STYLE-LICENSE). This edition fixes the default build date. The paper, source text and tables use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [attribution and licensing notes](README.md#attribution-and-licenses) for the complete scope.

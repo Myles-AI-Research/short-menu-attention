@@ -1,5 +1,7 @@
 # From short menus to top-k attention in long contexts
 
+[简体中文](README.zh.md)
+
 When several attention heads prefer different passages, adding ordinary words can change which passage wins. Can a cheaper scorer that agrees on every short list be trusted on the full document?
 
 For **fixed positive scores**, we give a sharp bound on the probability a selector can miss, even when heads coincide. A hidden winner is possible in much broader choice models. Here a fixed number of Luce heads limits how much the error can grow. Each head normalizes on the offered items before the teacher averages. A single student score vector normalizes once. The decision loss is the teacher probability missed by the student's list compared with the best list of the same size.
